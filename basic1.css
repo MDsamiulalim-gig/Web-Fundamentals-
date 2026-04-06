@@ -1,0 +1,51 @@
+/* Exercise 1 */
+p {
+  color: red;
+}
+
+/* Exercise 2 */
+.box {
+  background-color: blue;
+  color: white;
+  padding: 150px; /* There big blue box will show bigger */
+}
+
+/* Exercise 3 */
+#title {
+  font-size: 60px;
+}
+
+/* Exercise 4 */
+.center-text {
+  text-align: center;
+}
+
+/* Exercise 5 */
+body {
+  background-color: lightgray;
+}
+
+/* Exercise 6 */
+.upper {
+  text-transform: uppercase;
+}
+
+/* Exercise 7 */
+div p {
+  color: blue;
+}
+
+/* Exercise 8 */
+h3, .same-color {
+  color: green;
+}
+
+/* Exercise 9 */
+.bold {
+  font-weight: bold;
+}
+
+/* Exercise 10 */
+.hex {
+  color: #ff0000;
+}
